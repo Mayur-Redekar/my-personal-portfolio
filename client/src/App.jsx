@@ -17,8 +17,12 @@ function NotFound() {
   return (
     <div className="content-view">
       <div className="page-kicker">404 / NOT FOUND</div>
-      <h1 className="content-title">Lost in <span>the pixels.</span></h1>
-      <p className="content-lead">Try navigating to projects, focus areas, skills, about or contact.</p>
+      <h1 className="content-title">
+        Lost in <span>the pixels.</span>
+      </h1>
+      <p className="content-lead">
+        Try navigating to projects, focus areas, skills, about or contact.
+      </p>
     </div>
   );
 }
@@ -34,7 +38,10 @@ export default function App() {
         <Route path="/skills" element={<Skills />} />
         <Route path="/focus-areas" element={<FocusAreas />} />
         <Route path="/certifications" element={<Certifications />} />
-        <Route path="/exploring-technologies" element={<ExploringTechnologies />} />
+        <Route
+          path="/exploring-technologies"
+          element={<ExploringTechnologies />}
+        />
         <Route path="/projects" element={<Projects />} />
         <Route path="/projects/:slug" element={<ProjectDetail />} />
         <Route path="/timeline" element={<Timeline />} />
